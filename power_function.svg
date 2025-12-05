@@ -1,0 +1,61 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&amp;display=swap');
+      .box { fill: #f0f4f8; stroke: #333; stroke-width: 2px; }
+      .connector { stroke: #555555; stroke-width: 2px; marker-start: url(#arrow-start); marker-end: url(#arrow-end); }
+      .box-title { font-family: 'Noto Sans KR', sans-serif; font-size: 24px; font-weight: bold; text-anchor: middle; dominant-baseline: central; fill: #333; }
+      .desc-text { font-family: 'Noto Sans KR', sans-serif; font-size: 14px; fill: #555; }
+      .level-text { font-family: 'Noto Sans KR', sans-serif; font-size: 14px; font-weight: bold; fill: #d9534f; }
+    </style>
+    <marker id="arrow-start" markerWidth="10" markerHeight="10" refX="1" refY="5" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#555555" />
+    </marker>
+    <marker id="arrow-end" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555555" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <g id="connectors">
+    <line x1="365" y1="170" x2="275" y2="280" class="connector"/>
+    <line x1="435" y1="170" x2="525" y2="280" class="connector"/>
+    <line x1="330" y1="315" x2="470" y2="315" class="connector"/>
+  </g>
+
+  <g id="node-info" transform="translate(330, 100)">
+    <rect width="140" height="70" rx="5" ry="5" class="box"/>
+    <text x="70" y="35" class="box-title">정보</text>
+  </g>
+
+  <g id="node-resource" transform="translate(190, 280)">
+    <rect width="140" height="70" rx="5" ry="5" class="box"/>
+    <text x="70" y="35" class="box-title">자원</text>
+  </g>
+
+  <g id="node-execution" transform="translate(470, 280)">
+    <rect width="140" height="70" rx="5" ry="5" class="box"/>
+    <text x="70" y="35" class="box-title">실행</text>
+  </g>
+
+  <!-- 우측 층위 레이블 -->
+  <g id="level-labels" transform="translate(700, 0)">
+    <text x="0" y="135" class="level-text">최고권력 층위</text>
+    <text x="0" y="315" class="level-text">중간·대중 층위</text>
+  </g>
+
+  <!-- 개별 설명 텍스트 -->
+  <g transform="translate(400, 75)">
+    <text x="0" y="0" class="desc-text" text-anchor="middle">: 수집 · 분석 · 판단 ⇒ 의사결정 직접연결</text>
+  </g>
+
+  <g transform="translate(260, 365)">
+    <text x="0" y="0" class="desc-text" text-anchor="middle">: 보급부대 (경제체제 일반)</text>
+  </g>
+
+  <g transform="translate(540, 365)">
+    <text x="0" y="0" class="desc-text" text-anchor="middle">: 전투부대</text>
+  </g>
+
+</svg>
